@@ -29,7 +29,3 @@ The salary figures are midpoints of ranges, so they are estimates rather than ex
 **Skills used**
 
 Power Query transformations, custom columns, data types, cards, bar and column charts, tree maps, gauges, donut charts, report themes and dashboard layout.
-
-**Next steps**
-
-I would like to come back to this dataset and clean it much more thoroughly, for example by standardizing the job titles and programming languages, and then build a more advanced dashboard.
